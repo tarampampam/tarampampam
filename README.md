@@ -21,11 +21,11 @@
 #### 👷 Check out what I'm currently working on
 
 
-- [tarampampam/error-pages](https://github.com/tarampampam/error-pages) - 🪂 Tiny, zero-dep HTTP server &amp; Docker image serving pretty, themeable, localized HTTP error pages — drop-in for Traefik, Nginx, Kubernetes, and more (1 day ago)
-- [gacts/gitleaks](https://github.com/gacts/gitleaks) - 🚀 GitHub action for running gitleaks/gitleaks (no license key is required) (1 day ago)
-- [alexzulu/dayz-common-mod](https://github.com/alexzulu/dayz-common-mod) -  (3 days ago)
-- [alexzulu/dayz-stats-tg-bot](https://github.com/alexzulu/dayz-stats-tg-bot) -  (4 days ago)
-- [tarampampam/dayz-statez](https://github.com/tarampampam/dayz-statez) - A lightweight DayZ server mod and HTTP server that expose live server state as JSON (6 days ago)
+- [gacts/gitleaks](https://github.com/gacts/gitleaks) - 🚀 GitHub action for running gitleaks/gitleaks (no license key is required) (2 days ago)
+- [tarampampam/error-pages](https://github.com/tarampampam/error-pages) - 🪂 Tiny, zero-dep HTTP server &amp; Docker image serving pretty, themeable, localized HTTP error pages — drop-in for Traefik, Nginx, Kubernetes, and more (2 days ago)
+- [alexzulu/dayz-common-mod](https://github.com/alexzulu/dayz-common-mod) -  (4 days ago)
+- [alexzulu/dayz-stats-tg-bot](https://github.com/alexzulu/dayz-stats-tg-bot) -  (5 days ago)
+- [tarampampam/dayz-statez](https://github.com/tarampampam/dayz-statez) - A lightweight DayZ server mod and HTTP server that expose live server state as JSON (1 week ago)
 - [tarampampam/random-user-agent](https://github.com/tarampampam/random-user-agent) - 😎 Browser extension that automatically replaces the User-Agent with a randomized one (3 weeks ago)
 
 #### 🌱 My latest projects
@@ -38,18 +38,18 @@
 #### 🚀 Latest releases I've contributed to
 
 
-- [tarampampam/3proxy-docker](https://github.com/tarampampam/3proxy-docker) ([v2.7.0](https://github.com/tarampampam/3proxy-docker/releases/tag/v2.7.0), 1 day ago) - 🥷 Powerful and lightweight proxy server (3proxy) in a minimal docker image
-- [tarampampam/error-pages](https://github.com/tarampampam/error-pages) ([v4.2.8](https://github.com/tarampampam/error-pages/releases/tag/v4.2.8), 1 day ago) - 🪂 Tiny, zero-dep HTTP server &amp; Docker image serving pretty, themeable, localized HTTP error pages — drop-in for Traefik, Nginx, Kubernetes, and more
-- [gacts/gitleaks](https://github.com/gacts/gitleaks) ([v1.4.0](https://github.com/gacts/gitleaks/releases/tag/v1.4.0), 1 day ago) - 🚀 GitHub action for running gitleaks/gitleaks (no license key is required)
-- [alexzulu/dayz-common-mod](https://github.com/alexzulu/dayz-common-mod) ([v0.0.1](https://github.com/alexzulu/dayz-common-mod/releases/tag/v0.0.1), 3 days ago)
+- [tarampampam/3proxy-docker](https://github.com/tarampampam/3proxy-docker) ([v2.7.0](https://github.com/tarampampam/3proxy-docker/releases/tag/v2.7.0), 2 days ago) - 🥷 Powerful and lightweight proxy server (3proxy) in a minimal docker image
+- [tarampampam/error-pages](https://github.com/tarampampam/error-pages) ([v4.2.8](https://github.com/tarampampam/error-pages/releases/tag/v4.2.8), 2 days ago) - 🪂 Tiny, zero-dep HTTP server &amp; Docker image serving pretty, themeable, localized HTTP error pages — drop-in for Traefik, Nginx, Kubernetes, and more
+- [gacts/gitleaks](https://github.com/gacts/gitleaks) ([v1.4.0](https://github.com/gacts/gitleaks/releases/tag/v1.4.0), 2 days ago) - 🚀 GitHub action for running gitleaks/gitleaks (no license key is required)
+- [alexzulu/dayz-common-mod](https://github.com/alexzulu/dayz-common-mod) ([v0.0.1](https://github.com/alexzulu/dayz-common-mod/releases/tag/v0.0.1), 4 days ago)
 
 #### 🔨 Latest Pull Requests I published
 
 
-- [fix: Prevent panics for HTTP codes below 100](https://github.com/tarampampam/error-pages/pull/437) on [tarampampam/error-pages](https://github.com/tarampampam/error-pages) (1 day ago)
-- [Readme update](https://github.com/gacts/gitleaks/pull/131) on [gacts/gitleaks](https://github.com/gacts/gitleaks) (1 day ago)
-- [fix: &#34;path&#34; input value](https://github.com/gacts/gitleaks/pull/130) on [gacts/gitleaks](https://github.com/gacts/gitleaks) (2 days ago)
-- [✨ feat: Help command implemented](https://github.com/alexzulu/dayz-common-mod/pull/6) on [alexzulu/dayz-common-mod](https://github.com/alexzulu/dayz-common-mod) (3 days ago)
+- [fix: Prevent panics for HTTP codes below 100](https://github.com/tarampampam/error-pages/pull/437) on [tarampampam/error-pages](https://github.com/tarampampam/error-pages) (2 days ago)
+- [Readme update](https://github.com/gacts/gitleaks/pull/131) on [gacts/gitleaks](https://github.com/gacts/gitleaks) (2 days ago)
+- [fix: &#34;path&#34; input value](https://github.com/gacts/gitleaks/pull/130) on [gacts/gitleaks](https://github.com/gacts/gitleaks) (3 days ago)
+- [✨ feat: Help command implemented](https://github.com/alexzulu/dayz-common-mod/pull/6) on [alexzulu/dayz-common-mod](https://github.com/alexzulu/dayz-common-mod) (4 days ago)
 
 #### ⭐ Recent stars
 
