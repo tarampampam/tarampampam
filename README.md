@@ -21,12 +21,12 @@
 #### 👷 Check out what I'm currently working on
 
 
-- [alexzulu/dayz-brutal-infected-mod](https://github.com/alexzulu/dayz-brutal-infected-mod) - DayZ brutal infected mod (1 day ago)
-- [gacts/gitleaks](https://github.com/gacts/gitleaks) - 🚀 GitHub action for running gitleaks/gitleaks (no license key is required) (5 days ago)
-- [tarampampam/error-pages](https://github.com/tarampampam/error-pages) - 🪂 Tiny, zero-dep HTTP server &amp; Docker image serving pretty, themeable, localized HTTP error pages — drop-in for Traefik, Nginx, Kubernetes, and more (5 days ago)
+- [gacts/run-and-post-run](https://github.com/gacts/run-and-post-run) - 🚀 A simple GitHub action that allows you to execute commands on place and in post-run, once a workflow job has ended. (today)
+- [alexzulu/dayz-brutal-infected-mod](https://github.com/alexzulu/dayz-brutal-infected-mod) - DayZ brutal infected mod (2 days ago)
+- [tarampampam/error-pages](https://github.com/tarampampam/error-pages) - 🪂 Tiny, zero-dep HTTP server &amp; Docker image serving pretty, themeable, localized HTTP error pages — drop-in for Traefik, Nginx, Kubernetes, and more (6 days ago)
+- [gacts/gitleaks](https://github.com/gacts/gitleaks) - 🚀 GitHub action for running gitleaks/gitleaks (no license key is required) (6 days ago)
 - [alexzulu/dayz-common-mod](https://github.com/alexzulu/dayz-common-mod) -  (1 week ago)
 - [alexzulu/dayz-stats-tg-bot](https://github.com/alexzulu/dayz-stats-tg-bot) -  (1 week ago)
-- [tarampampam/dayz-statez](https://github.com/tarampampam/dayz-statez) - A lightweight DayZ server mod and HTTP server that expose live server state as JSON (1 week ago)
 
 #### 🌱 My latest projects
 
@@ -38,18 +38,18 @@
 #### 🚀 Latest releases I've contributed to
 
 
-- [alexzulu/dayz-brutal-infected-mod](https://github.com/alexzulu/dayz-brutal-infected-mod) ([v0.0.3](https://github.com/alexzulu/dayz-brutal-infected-mod/releases/tag/v0.0.3), 1 day ago) - DayZ brutal infected mod
-- [tarampampam/3proxy-docker](https://github.com/tarampampam/3proxy-docker) ([v2.7.0](https://github.com/tarampampam/3proxy-docker/releases/tag/v2.7.0), 5 days ago) - 🥷 Powerful and lightweight proxy server (3proxy) in a minimal docker image
-- [tarampampam/error-pages](https://github.com/tarampampam/error-pages) ([v4.2.8](https://github.com/tarampampam/error-pages/releases/tag/v4.2.8), 5 days ago) - 🪂 Tiny, zero-dep HTTP server &amp; Docker image serving pretty, themeable, localized HTTP error pages — drop-in for Traefik, Nginx, Kubernetes, and more
-- [gacts/gitleaks](https://github.com/gacts/gitleaks) ([v1.4.0](https://github.com/gacts/gitleaks/releases/tag/v1.4.0), 5 days ago) - 🚀 GitHub action for running gitleaks/gitleaks (no license key is required)
+- [gacts/run-and-post-run](https://github.com/gacts/run-and-post-run) ([v1.5.0](https://github.com/gacts/run-and-post-run/releases/tag/v1.5.0), today) - 🚀 A simple GitHub action that allows you to execute commands on place and in post-run, once a workflow job has ended.
+- [alexzulu/dayz-brutal-infected-mod](https://github.com/alexzulu/dayz-brutal-infected-mod) ([v0.0.3](https://github.com/alexzulu/dayz-brutal-infected-mod/releases/tag/v0.0.3), 2 days ago) - DayZ brutal infected mod
+- [tarampampam/3proxy-docker](https://github.com/tarampampam/3proxy-docker) ([v2.7.0](https://github.com/tarampampam/3proxy-docker/releases/tag/v2.7.0), 6 days ago) - 🥷 Powerful and lightweight proxy server (3proxy) in a minimal docker image
+- [tarampampam/error-pages](https://github.com/tarampampam/error-pages) ([v4.2.8](https://github.com/tarampampam/error-pages/releases/tag/v4.2.8), 6 days ago) - 🪂 Tiny, zero-dep HTTP server &amp; Docker image serving pretty, themeable, localized HTTP error pages — drop-in for Traefik, Nginx, Kubernetes, and more
 
 #### 🔨 Latest Pull Requests I published
 
 
-- [feat: Damage vehicle parts on infected melee](https://github.com/alexzulu/dayz-brutal-infected-mod/pull/1) on [alexzulu/dayz-brutal-infected-mod](https://github.com/alexzulu/dayz-brutal-infected-mod) (1 day ago)
-- [fix: Prevent panics for HTTP codes below 100](https://github.com/tarampampam/error-pages/pull/437) on [tarampampam/error-pages](https://github.com/tarampampam/error-pages) (5 days ago)
-- [Readme update](https://github.com/gacts/gitleaks/pull/131) on [gacts/gitleaks](https://github.com/gacts/gitleaks) (5 days ago)
-- [fix: &#34;path&#34; input value](https://github.com/gacts/gitleaks/pull/130) on [gacts/gitleaks](https://github.com/gacts/gitleaks) (6 days ago)
+- [chore: Migrate action from JavaScript to TypeScript](https://github.com/gacts/run-and-post-run/pull/89) on [gacts/run-and-post-run](https://github.com/gacts/run-and-post-run) (today)
+- [feat: Damage vehicle parts on infected melee](https://github.com/alexzulu/dayz-brutal-infected-mod/pull/1) on [alexzulu/dayz-brutal-infected-mod](https://github.com/alexzulu/dayz-brutal-infected-mod) (2 days ago)
+- [fix: Prevent panics for HTTP codes below 100](https://github.com/tarampampam/error-pages/pull/437) on [tarampampam/error-pages](https://github.com/tarampampam/error-pages) (6 days ago)
+- [Readme update](https://github.com/gacts/gitleaks/pull/131) on [gacts/gitleaks](https://github.com/gacts/gitleaks) (6 days ago)
 
 #### ⭐ Recent stars
 
