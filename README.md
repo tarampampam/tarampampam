@@ -21,12 +21,12 @@
 #### 👷 Check out what I'm currently working on
 
 
-- [tarampampam/random-user-agent](https://github.com/tarampampam/random-user-agent) - 😎 Browser extension that automatically replaces the User-Agent with a randomized one (today)
-- [gacts/run-and-post-run](https://github.com/gacts/run-and-post-run) - 🚀 A simple GitHub action that allows you to execute commands on place and in post-run, once a workflow job has ended. (1 day ago)
-- [alexzulu/dayz-brutal-infected-mod](https://github.com/alexzulu/dayz-brutal-infected-mod) - DayZ brutal infected mod (3 days ago)
+- [gacts/github-slug](https://github.com/gacts/github-slug) - 🚀 GitHub Action to expose safe slugs, parsed version components, and additional build metadata inside your workflow (today)
+- [tarampampam/random-user-agent](https://github.com/tarampampam/random-user-agent) - 😎 Browser extension that automatically replaces the User-Agent with a randomized one (1 day ago)
+- [gacts/run-and-post-run](https://github.com/gacts/run-and-post-run) - 🚀 A simple GitHub action that allows you to execute commands on place and in post-run, once a workflow job has ended. (2 days ago)
+- [alexzulu/dayz-brutal-infected-mod](https://github.com/alexzulu/dayz-brutal-infected-mod) - DayZ brutal infected mod (4 days ago)
 - [tarampampam/error-pages](https://github.com/tarampampam/error-pages) - 🪂 Tiny, zero-dep HTTP server &amp; Docker image serving pretty, themeable, localized HTTP error pages — drop-in for Traefik, Nginx, Kubernetes, and more (1 week ago)
 - [gacts/gitleaks](https://github.com/gacts/gitleaks) - 🚀 GitHub action for running gitleaks/gitleaks (no license key is required) (1 week ago)
-- [alexzulu/dayz-common-mod](https://github.com/alexzulu/dayz-common-mod) -  (1 week ago)
 
 #### 🌱 My latest projects
 
@@ -38,17 +38,17 @@
 #### 🚀 Latest releases I've contributed to
 
 
-- [gacts/run-and-post-run](https://github.com/gacts/run-and-post-run) ([v1.5.0](https://github.com/gacts/run-and-post-run/releases/tag/v1.5.0), 1 day ago) - 🚀 A simple GitHub action that allows you to execute commands on place and in post-run, once a workflow job has ended.
-- [alexzulu/dayz-brutal-infected-mod](https://github.com/alexzulu/dayz-brutal-infected-mod) ([v0.0.3](https://github.com/alexzulu/dayz-brutal-infected-mod/releases/tag/v0.0.3), 3 days ago) - DayZ brutal infected mod
+- [gacts/github-slug](https://github.com/gacts/github-slug) ([v1.4.0](https://github.com/gacts/github-slug/releases/tag/v1.4.0), 1 day ago) - 🚀 GitHub Action to expose safe slugs, parsed version components, and additional build metadata inside your workflow
+- [gacts/run-and-post-run](https://github.com/gacts/run-and-post-run) ([v1.5.0](https://github.com/gacts/run-and-post-run/releases/tag/v1.5.0), 2 days ago) - 🚀 A simple GitHub action that allows you to execute commands on place and in post-run, once a workflow job has ended.
+- [alexzulu/dayz-brutal-infected-mod](https://github.com/alexzulu/dayz-brutal-infected-mod) ([v0.0.3](https://github.com/alexzulu/dayz-brutal-infected-mod/releases/tag/v0.0.3), 4 days ago) - DayZ brutal infected mod
 - [tarampampam/3proxy-docker](https://github.com/tarampampam/3proxy-docker) ([v2.7.0](https://github.com/tarampampam/3proxy-docker/releases/tag/v2.7.0), 1 week ago) - 🥷 Powerful and lightweight proxy server (3proxy) in a minimal docker image
-- [tarampampam/error-pages](https://github.com/tarampampam/error-pages) ([v4.2.8](https://github.com/tarampampam/error-pages/releases/tag/v4.2.8), 1 week ago) - 🪂 Tiny, zero-dep HTTP server &amp; Docker image serving pretty, themeable, localized HTTP error pages — drop-in for Traefik, Nginx, Kubernetes, and more
 
 #### 🔨 Latest Pull Requests I published
 
 
-- [chore: Migrate action from JavaScript to TypeScript](https://github.com/gacts/github-slug/pull/110) on [gacts/github-slug](https://github.com/gacts/github-slug) (today)
-- [chore: Migrate action from JavaScript to TypeScript](https://github.com/gacts/run-and-post-run/pull/89) on [gacts/run-and-post-run](https://github.com/gacts/run-and-post-run) (1 day ago)
-- [feat: Damage vehicle parts on infected melee](https://github.com/alexzulu/dayz-brutal-infected-mod/pull/1) on [alexzulu/dayz-brutal-infected-mod](https://github.com/alexzulu/dayz-brutal-infected-mod) (3 days ago)
+- [chore: Migrate action from JavaScript to TypeScript](https://github.com/gacts/github-slug/pull/110) on [gacts/github-slug](https://github.com/gacts/github-slug) (1 day ago)
+- [chore: Migrate action from JavaScript to TypeScript](https://github.com/gacts/run-and-post-run/pull/89) on [gacts/run-and-post-run](https://github.com/gacts/run-and-post-run) (2 days ago)
+- [feat: Damage vehicle parts on infected melee](https://github.com/alexzulu/dayz-brutal-infected-mod/pull/1) on [alexzulu/dayz-brutal-infected-mod](https://github.com/alexzulu/dayz-brutal-infected-mod) (4 days ago)
 - [fix: Prevent panics for HTTP codes below 100](https://github.com/tarampampam/error-pages/pull/437) on [tarampampam/error-pages](https://github.com/tarampampam/error-pages) (1 week ago)
 
 #### ⭐ Recent stars
