@@ -21,12 +21,12 @@
 #### 👷 Check out what I'm currently working on
 
 
-- [gacts/gitleaks](https://github.com/gacts/gitleaks) - 🚀 GitHub action for running gitleaks/gitleaks (no license key is required) (1 day ago)
-- [gacts/github-slug](https://github.com/gacts/github-slug) - 🚀 GitHub Action to expose safe slugs, parsed version components, and additional build metadata inside your workflow (5 days ago)
-- [tarampampam/random-user-agent](https://github.com/tarampampam/random-user-agent) - 😎 Browser extension that automatically replaces the User-Agent with a randomized one (6 days ago)
+- [gacts/gitleaks](https://github.com/gacts/gitleaks) - 🚀 GitHub action for running gitleaks/gitleaks (no license key is required) (2 days ago)
+- [gacts/github-slug](https://github.com/gacts/github-slug) - 🚀 GitHub Action to expose safe slugs, parsed version components, and additional build metadata inside your workflow (6 days ago)
+- [tarampampam/random-user-agent](https://github.com/tarampampam/random-user-agent) - 😎 Browser extension that automatically replaces the User-Agent with a randomized one (1 week ago)
 - [gacts/run-and-post-run](https://github.com/gacts/run-and-post-run) - 🚀 A simple GitHub action that allows you to execute commands on place and in post-run, once a workflow job has ended. (1 week ago)
 - [alexzulu/dayz-brutal-infected-mod](https://github.com/alexzulu/dayz-brutal-infected-mod) - DayZ brutal infected mod (1 week ago)
-- [tarampampam/error-pages](https://github.com/tarampampam/error-pages) - 🪂 Tiny, zero-dep HTTP server &amp; Docker image serving pretty, themeable, localized HTTP error pages — drop-in for Traefik, Nginx, Kubernetes, and more (1 week ago)
+- [tarampampam/error-pages](https://github.com/tarampampam/error-pages) - 🪂 Tiny, zero-dep HTTP server &amp; Docker image serving pretty, themeable, localized HTTP error pages — drop-in for Traefik, Nginx, Kubernetes, and more (2 weeks ago)
 
 #### 🌱 My latest projects
 
@@ -38,16 +38,16 @@
 #### 🚀 Latest releases I've contributed to
 
 
-- [tarampampam/3proxy-docker](https://github.com/tarampampam/3proxy-docker) ([v2.8.0](https://github.com/tarampampam/3proxy-docker/releases/tag/v2.8.0), 1 day ago) - 🥷 Powerful and lightweight proxy server (3proxy) in a minimal docker image
-- [gacts/run-and-post-run](https://github.com/gacts/run-and-post-run) ([v2.0.0](https://github.com/gacts/run-and-post-run/releases/tag/v2.0.0), 1 day ago) - 🚀 A simple GitHub action that allows you to execute commands on place and in post-run, once a workflow job has ended.
-- [gacts/github-slug](https://github.com/gacts/github-slug) ([v1.4.0](https://github.com/gacts/github-slug/releases/tag/v1.4.0), 6 days ago) - 🚀 GitHub Action to expose safe slugs, parsed version components, and additional build metadata inside your workflow
+- [tarampampam/3proxy-docker](https://github.com/tarampampam/3proxy-docker) ([v2.8.0](https://github.com/tarampampam/3proxy-docker/releases/tag/v2.8.0), 2 days ago) - 🥷 Powerful and lightweight proxy server (3proxy) in a minimal docker image
+- [gacts/run-and-post-run](https://github.com/gacts/run-and-post-run) ([v2.0.0](https://github.com/gacts/run-and-post-run/releases/tag/v2.0.0), 2 days ago) - 🚀 A simple GitHub action that allows you to execute commands on place and in post-run, once a workflow job has ended.
+- [gacts/github-slug](https://github.com/gacts/github-slug) ([v1.4.0](https://github.com/gacts/github-slug/releases/tag/v1.4.0), 1 week ago) - 🚀 GitHub Action to expose safe slugs, parsed version components, and additional build metadata inside your workflow
 - [alexzulu/dayz-brutal-infected-mod](https://github.com/alexzulu/dayz-brutal-infected-mod) ([v0.0.3](https://github.com/alexzulu/dayz-brutal-infected-mod/releases/tag/v0.0.3), 1 week ago) - DayZ brutal infected mod
 
 #### 🔨 Latest Pull Requests I published
 
 
-- [chore: Code refactoring &#43; add unit tests](https://github.com/gacts/gitleaks/pull/133) on [gacts/gitleaks](https://github.com/gacts/gitleaks) (2 days ago)
-- [chore: Migrate action from JavaScript to TypeScript](https://github.com/gacts/github-slug/pull/110) on [gacts/github-slug](https://github.com/gacts/github-slug) (6 days ago)
+- [chore: Code refactoring &#43; add unit tests](https://github.com/gacts/gitleaks/pull/133) on [gacts/gitleaks](https://github.com/gacts/gitleaks) (3 days ago)
+- [chore: Migrate action from JavaScript to TypeScript](https://github.com/gacts/github-slug/pull/110) on [gacts/github-slug](https://github.com/gacts/github-slug) (1 week ago)
 - [chore: Migrate action from JavaScript to TypeScript](https://github.com/gacts/run-and-post-run/pull/89) on [gacts/run-and-post-run](https://github.com/gacts/run-and-post-run) (1 week ago)
 - [feat: Damage vehicle parts on infected melee](https://github.com/alexzulu/dayz-brutal-infected-mod/pull/1) on [alexzulu/dayz-brutal-infected-mod](https://github.com/alexzulu/dayz-brutal-infected-mod) (1 week ago)
 
@@ -57,7 +57,7 @@
 - [rhysd/actionlint](https://github.com/rhysd/actionlint) - :octocat: Static checker for GitHub Actions workflow files (1 month ago)
 - [kubernetes-sigs/external-dns](https://github.com/kubernetes-sigs/external-dns) - Configure external DNS servers dynamically from Kubernetes resources (1 month ago)
 - [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) - SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling. (1 month ago)
-- [fosrl/pangolin](https://github.com/fosrl/pangolin) - Open-source reverse proxy and VPN replacement built on WireGuard®. Give users access to private apps, servers, and AI models from anywhere, by role, without opening ports. (1 month ago)
+- [fosrl/pangolin](https://github.com/fosrl/pangolin) - Open-source reverse proxy and VPN replacement built on WireGuard®. Identity-aware, zero-trust access to private apps, servers, and AI models from anywhere, without opening ports. (1 month ago)
 
 #### 💬 Feedback
 
