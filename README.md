@@ -21,8 +21,8 @@
 #### 👷 Check out what I'm currently working on
 
 
-- [gacts/gitleaks](https://github.com/gacts/gitleaks) - 🚀 GitHub action for running gitleaks/gitleaks (no license key is required) (2 days ago)
-- [gacts/github-slug](https://github.com/gacts/github-slug) - 🚀 GitHub Action to expose safe slugs, parsed version components, and additional build metadata inside your workflow (6 days ago)
+- [gacts/gitleaks](https://github.com/gacts/gitleaks) - 🚀 GitHub action for running gitleaks/gitleaks (no license key is required) (3 days ago)
+- [gacts/github-slug](https://github.com/gacts/github-slug) - 🚀 GitHub Action to expose safe slugs, parsed version components, and additional build metadata inside your workflow (1 week ago)
 - [tarampampam/random-user-agent](https://github.com/tarampampam/random-user-agent) - 😎 Browser extension that automatically replaces the User-Agent with a randomized one (1 week ago)
 - [gacts/run-and-post-run](https://github.com/gacts/run-and-post-run) - 🚀 A simple GitHub action that allows you to execute commands on place and in post-run, once a workflow job has ended. (1 week ago)
 - [alexzulu/dayz-brutal-infected-mod](https://github.com/alexzulu/dayz-brutal-infected-mod) - DayZ brutal infected mod (1 week ago)
@@ -38,15 +38,15 @@
 #### 🚀 Latest releases I've contributed to
 
 
-- [tarampampam/3proxy-docker](https://github.com/tarampampam/3proxy-docker) ([v2.8.0](https://github.com/tarampampam/3proxy-docker/releases/tag/v2.8.0), 2 days ago) - 🥷 Powerful and lightweight proxy server (3proxy) in a minimal docker image
-- [gacts/run-and-post-run](https://github.com/gacts/run-and-post-run) ([v2.0.0](https://github.com/gacts/run-and-post-run/releases/tag/v2.0.0), 2 days ago) - 🚀 A simple GitHub action that allows you to execute commands on place and in post-run, once a workflow job has ended.
+- [tarampampam/3proxy-docker](https://github.com/tarampampam/3proxy-docker) ([v2.8.0](https://github.com/tarampampam/3proxy-docker/releases/tag/v2.8.0), 3 days ago) - 🥷 Powerful and lightweight proxy server (3proxy) in a minimal docker image
+- [gacts/run-and-post-run](https://github.com/gacts/run-and-post-run) ([v2.0.0](https://github.com/gacts/run-and-post-run/releases/tag/v2.0.0), 3 days ago) - 🚀 A simple GitHub action that allows you to execute commands on place and in post-run, once a workflow job has ended.
 - [gacts/github-slug](https://github.com/gacts/github-slug) ([v1.4.0](https://github.com/gacts/github-slug/releases/tag/v1.4.0), 1 week ago) - 🚀 GitHub Action to expose safe slugs, parsed version components, and additional build metadata inside your workflow
 - [alexzulu/dayz-brutal-infected-mod](https://github.com/alexzulu/dayz-brutal-infected-mod) ([v0.0.3](https://github.com/alexzulu/dayz-brutal-infected-mod/releases/tag/v0.0.3), 1 week ago) - DayZ brutal infected mod
 
 #### 🔨 Latest Pull Requests I published
 
 
-- [chore: Code refactoring &#43; add unit tests](https://github.com/gacts/gitleaks/pull/133) on [gacts/gitleaks](https://github.com/gacts/gitleaks) (3 days ago)
+- [chore: Code refactoring &#43; add unit tests](https://github.com/gacts/gitleaks/pull/133) on [gacts/gitleaks](https://github.com/gacts/gitleaks) (4 days ago)
 - [chore: Migrate action from JavaScript to TypeScript](https://github.com/gacts/github-slug/pull/110) on [gacts/github-slug](https://github.com/gacts/github-slug) (1 week ago)
 - [chore: Migrate action from JavaScript to TypeScript](https://github.com/gacts/run-and-post-run/pull/89) on [gacts/run-and-post-run](https://github.com/gacts/run-and-post-run) (1 week ago)
 - [feat: Damage vehicle parts on infected melee](https://github.com/alexzulu/dayz-brutal-infected-mod/pull/1) on [alexzulu/dayz-brutal-infected-mod](https://github.com/alexzulu/dayz-brutal-infected-mod) (1 week ago)
