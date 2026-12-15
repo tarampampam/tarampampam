@@ -21,12 +21,12 @@
 #### 👷 Check out what I'm currently working on
 
 
-- [gacts/gitleaks](https://github.com/gacts/gitleaks) - 🚀 GitHub action for running gitleaks/gitleaks (no license key is required) (5 days ago)
-- [gacts/github-slug](https://github.com/gacts/github-slug) - 🚀 GitHub Action to expose safe slugs, parsed version components, and additional build metadata inside your workflow (1 week ago)
-- [tarampampam/random-user-agent](https://github.com/tarampampam/random-user-agent) - 😎 Browser extension that automatically replaces the User-Agent with a randomized one (1 week ago)
-- [gacts/run-and-post-run](https://github.com/gacts/run-and-post-run) - 🚀 A simple GitHub action that allows you to execute commands on place and in post-run, once a workflow job has ended. (1 week ago)
-- [alexzulu/dayz-brutal-infected-mod](https://github.com/alexzulu/dayz-brutal-infected-mod) - DayZ brutal infected mod (1 week ago)
-- [tarampampam/error-pages](https://github.com/tarampampam/error-pages) - 🪂 Tiny, zero-dep HTTP server &amp; Docker image serving pretty, themeable, localized HTTP error pages — drop-in for Traefik, Nginx, Kubernetes, and more (2 weeks ago)
+- [tarampampam/video-dl-bot](https://github.com/tarampampam/video-dl-bot) - 🤖 A Telegram bot for downloading videos from various platforms directly within Telegram (today)
+- [gacts/gitleaks](https://github.com/gacts/gitleaks) - 🚀 GitHub action for running gitleaks/gitleaks (no license key is required) (today)
+- [gacts/add-to-release-notes](https://github.com/gacts/add-to-release-notes) - 🚀 This action allows you to add content to GitHub release notes programmatically (today)
+- [gacts/install-dnscontrol](https://github.com/gacts/install-dnscontrol) - 🚀 Installs DNSControl into your actions workflow (today)
+- [gacts/directory-listing](https://github.com/gacts/directory-listing) - 🚀 GitHub Action to generate `index.html` files for directory listings (today)
+- [iddqd-uk/apps](https://github.com/iddqd-uk/apps) - 💻 Charts &amp; configuration of the cluster (today)
 
 #### 🌱 My latest projects
 
@@ -38,25 +38,25 @@
 #### 🚀 Latest releases I've contributed to
 
 
-- [tarampampam/3proxy-docker](https://github.com/tarampampam/3proxy-docker) ([v2.8.0](https://github.com/tarampampam/3proxy-docker/releases/tag/v2.8.0), 5 days ago) - 🥷 Powerful and lightweight proxy server (3proxy) in a minimal docker image
-- [gacts/run-and-post-run](https://github.com/gacts/run-and-post-run) ([v2.0.0](https://github.com/gacts/run-and-post-run/releases/tag/v2.0.0), 5 days ago) - 🚀 A simple GitHub action that allows you to execute commands on place and in post-run, once a workflow job has ended.
-- [gacts/github-slug](https://github.com/gacts/github-slug) ([v1.4.0](https://github.com/gacts/github-slug/releases/tag/v1.4.0), 1 week ago) - 🚀 GitHub Action to expose safe slugs, parsed version components, and additional build metadata inside your workflow
-- [alexzulu/dayz-brutal-infected-mod](https://github.com/alexzulu/dayz-brutal-infected-mod) ([v0.0.3](https://github.com/alexzulu/dayz-brutal-infected-mod/releases/tag/v0.0.3), 1 week ago) - DayZ brutal infected mod
+- [gacts/directory-listing](https://github.com/gacts/directory-listing) ([v1.1.0](https://github.com/gacts/directory-listing/releases/tag/v1.1.0), today) - 🚀 GitHub Action to generate `index.html` files for directory listings
+- [gacts/add-to-release-notes](https://github.com/gacts/add-to-release-notes) ([v1.1.0](https://github.com/gacts/add-to-release-notes/releases/tag/v1.1.0), today) - 🚀 This action allows you to add content to GitHub release notes programmatically
+- [gacts/gitleaks](https://github.com/gacts/gitleaks) ([v1.5.0](https://github.com/gacts/gitleaks/releases/tag/v1.5.0), today) - 🚀 GitHub action for running gitleaks/gitleaks (no license key is required)
+- [gacts/install-dnscontrol](https://github.com/gacts/install-dnscontrol) ([v1.4.0](https://github.com/gacts/install-dnscontrol/releases/tag/v1.4.0), today) - 🚀 Installs DNSControl into your actions workflow
 
 #### 🔨 Latest Pull Requests I published
 
 
-- [chore: Code refactoring &#43; add unit tests](https://github.com/gacts/gitleaks/pull/133) on [gacts/gitleaks](https://github.com/gacts/gitleaks) (6 days ago)
-- [chore: Migrate action from JavaScript to TypeScript](https://github.com/gacts/github-slug/pull/110) on [gacts/github-slug](https://github.com/gacts/github-slug) (1 week ago)
-- [chore: Migrate action from JavaScript to TypeScript](https://github.com/gacts/run-and-post-run/pull/89) on [gacts/run-and-post-run](https://github.com/gacts/run-and-post-run) (1 week ago)
-- [feat: Damage vehicle parts on infected melee](https://github.com/alexzulu/dayz-brutal-infected-mod/pull/1) on [alexzulu/dayz-brutal-infected-mod](https://github.com/alexzulu/dayz-brutal-infected-mod) (1 week ago)
+- [chore: Migrate the action from JavaScript to TypeScript](https://github.com/gacts/directory-listing/pull/40) on [gacts/directory-listing](https://github.com/gacts/directory-listing) (today)
+- [chore: Migrate the action from JavaScript to TypeScript](https://github.com/gacts/add-to-release-notes/pull/35) on [gacts/add-to-release-notes](https://github.com/gacts/add-to-release-notes) (today)
+- [chore: Drop the @actions/github dependency for latest-version resolution](https://github.com/gacts/gitleaks/pull/134) on [gacts/gitleaks](https://github.com/gacts/gitleaks) (today)
+- [chore: Migrate the action from JavaScript to TypeScript](https://github.com/gacts/install-dnscontrol/pull/122) on [gacts/install-dnscontrol](https://github.com/gacts/install-dnscontrol) (today)
 
 #### ⭐ Recent stars
 
 
 - [rhysd/actionlint](https://github.com/rhysd/actionlint) - :octocat: Static checker for GitHub Actions workflow files (1 month ago)
 - [kubernetes-sigs/external-dns](https://github.com/kubernetes-sigs/external-dns) - Configure external DNS servers dynamically from Kubernetes resources (1 month ago)
-- [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) - SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling. (1 month ago)
+- [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) - SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling. (2 months ago)
 - [fosrl/pangolin](https://github.com/fosrl/pangolin) - Open-source reverse proxy and VPN replacement built on WireGuard®. Identity-aware, zero-trust access to private apps, servers, and AI models from anywhere, without opening ports. (2 months ago)
 
 #### 💬 Feedback
