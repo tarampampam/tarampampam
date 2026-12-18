@@ -21,12 +21,12 @@
 #### 👷 Check out what I'm currently working on
 
 
-- [tarampampam/video-dl-bot](https://github.com/tarampampam/video-dl-bot) - 🤖 A Telegram bot for downloading videos from various platforms directly within Telegram (2 days ago)
-- [gacts/gitleaks](https://github.com/gacts/gitleaks) - 🚀 GitHub action for running gitleaks/gitleaks (no license key is required) (2 days ago)
-- [gacts/add-to-release-notes](https://github.com/gacts/add-to-release-notes) - 🚀 This action allows you to add content to GitHub release notes programmatically (2 days ago)
-- [gacts/install-dnscontrol](https://github.com/gacts/install-dnscontrol) - 🚀 Installs DNSControl into your actions workflow (2 days ago)
-- [gacts/directory-listing](https://github.com/gacts/directory-listing) - 🚀 GitHub Action to generate `index.html` files for directory listings (2 days ago)
-- [iddqd-uk/apps](https://github.com/iddqd-uk/apps) - 💻 Charts &amp; configuration of the cluster (2 days ago)
+- [tarampampam/video-dl-bot](https://github.com/tarampampam/video-dl-bot) - 🤖 A Telegram bot for downloading videos from various platforms directly within Telegram (3 days ago)
+- [gacts/gitleaks](https://github.com/gacts/gitleaks) - 🚀 GitHub action for running gitleaks/gitleaks (no license key is required) (3 days ago)
+- [gacts/add-to-release-notes](https://github.com/gacts/add-to-release-notes) - 🚀 This action allows you to add content to GitHub release notes programmatically (3 days ago)
+- [gacts/install-dnscontrol](https://github.com/gacts/install-dnscontrol) - 🚀 Installs DNSControl into your actions workflow (3 days ago)
+- [gacts/directory-listing](https://github.com/gacts/directory-listing) - 🚀 GitHub Action to generate `index.html` files for directory listings (3 days ago)
+- [iddqd-uk/apps](https://github.com/iddqd-uk/apps) - 💻 Charts &amp; configuration of the cluster (3 days ago)
 
 #### 🌱 My latest projects
 
@@ -38,18 +38,18 @@
 #### 🚀 Latest releases I've contributed to
 
 
-- [gacts/directory-listing](https://github.com/gacts/directory-listing) ([v1.1.0](https://github.com/gacts/directory-listing/releases/tag/v1.1.0), 2 days ago) - 🚀 GitHub Action to generate `index.html` files for directory listings
-- [gacts/add-to-release-notes](https://github.com/gacts/add-to-release-notes) ([v1.1.0](https://github.com/gacts/add-to-release-notes/releases/tag/v1.1.0), 2 days ago) - 🚀 This action allows you to add content to GitHub release notes programmatically
-- [gacts/gitleaks](https://github.com/gacts/gitleaks) ([v1.5.0](https://github.com/gacts/gitleaks/releases/tag/v1.5.0), 2 days ago) - 🚀 GitHub action for running gitleaks/gitleaks (no license key is required)
-- [gacts/install-dnscontrol](https://github.com/gacts/install-dnscontrol) ([v1.4.0](https://github.com/gacts/install-dnscontrol/releases/tag/v1.4.0), 2 days ago) - 🚀 Installs DNSControl into your actions workflow
+- [gacts/directory-listing](https://github.com/gacts/directory-listing) ([v1.1.0](https://github.com/gacts/directory-listing/releases/tag/v1.1.0), 3 days ago) - 🚀 GitHub Action to generate `index.html` files for directory listings
+- [gacts/add-to-release-notes](https://github.com/gacts/add-to-release-notes) ([v1.1.0](https://github.com/gacts/add-to-release-notes/releases/tag/v1.1.0), 3 days ago) - 🚀 This action allows you to add content to GitHub release notes programmatically
+- [gacts/gitleaks](https://github.com/gacts/gitleaks) ([v1.5.0](https://github.com/gacts/gitleaks/releases/tag/v1.5.0), 3 days ago) - 🚀 GitHub action for running gitleaks/gitleaks (no license key is required)
+- [gacts/install-dnscontrol](https://github.com/gacts/install-dnscontrol) ([v1.4.0](https://github.com/gacts/install-dnscontrol/releases/tag/v1.4.0), 3 days ago) - 🚀 Installs DNSControl into your actions workflow
 
 #### 🔨 Latest Pull Requests I published
 
 
-- [chore: Migrate the action from JavaScript to TypeScript](https://github.com/gacts/directory-listing/pull/40) on [gacts/directory-listing](https://github.com/gacts/directory-listing) (2 days ago)
-- [chore: Migrate the action from JavaScript to TypeScript](https://github.com/gacts/add-to-release-notes/pull/35) on [gacts/add-to-release-notes](https://github.com/gacts/add-to-release-notes) (2 days ago)
-- [chore: Drop the @actions/github dependency for latest-version resolution](https://github.com/gacts/gitleaks/pull/134) on [gacts/gitleaks](https://github.com/gacts/gitleaks) (2 days ago)
-- [chore: Migrate the action from JavaScript to TypeScript](https://github.com/gacts/install-dnscontrol/pull/122) on [gacts/install-dnscontrol](https://github.com/gacts/install-dnscontrol) (2 days ago)
+- [chore: Migrate the action from JavaScript to TypeScript](https://github.com/gacts/directory-listing/pull/40) on [gacts/directory-listing](https://github.com/gacts/directory-listing) (3 days ago)
+- [chore: Migrate the action from JavaScript to TypeScript](https://github.com/gacts/add-to-release-notes/pull/35) on [gacts/add-to-release-notes](https://github.com/gacts/add-to-release-notes) (3 days ago)
+- [chore: Drop the @actions/github dependency for latest-version resolution](https://github.com/gacts/gitleaks/pull/134) on [gacts/gitleaks](https://github.com/gacts/gitleaks) (3 days ago)
+- [chore: Migrate the action from JavaScript to TypeScript](https://github.com/gacts/install-dnscontrol/pull/122) on [gacts/install-dnscontrol](https://github.com/gacts/install-dnscontrol) (3 days ago)
 
 #### ⭐ Recent stars
 
