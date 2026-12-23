@@ -38,7 +38,7 @@
 #### 🚀 Latest releases I've contributed to
 
 
-- [tarampampam/3proxy-docker](https://github.com/tarampampam/3proxy-docker) ([v2.9.0](https://github.com/tarampampam/3proxy-docker/releases/tag/v2.9.0), 2 days ago) - 🥷 Powerful and lightweight proxy server (3proxy) in a minimal docker image
+- [tarampampam/3proxy-docker](https://github.com/tarampampam/3proxy-docker) ([v2.9.0](https://github.com/tarampampam/3proxy-docker/releases/tag/v2.9.0), 3 days ago) - 🥷 Powerful and lightweight proxy server (3proxy) in a minimal docker image
 - [gacts/directory-listing](https://github.com/gacts/directory-listing) ([v1.1.0](https://github.com/gacts/directory-listing/releases/tag/v1.1.0), 1 week ago) - 🚀 GitHub Action to generate `index.html` files for directory listings
 - [gacts/add-to-release-notes](https://github.com/gacts/add-to-release-notes) ([v1.1.0](https://github.com/gacts/add-to-release-notes/releases/tag/v1.1.0), 1 week ago) - 🚀 This action allows you to add content to GitHub release notes programmatically
 - [gacts/gitleaks](https://github.com/gacts/gitleaks) ([v1.5.0](https://github.com/gacts/gitleaks/releases/tag/v1.5.0), 1 week ago) - 🚀 GitHub action for running gitleaks/gitleaks (no license key is required)
