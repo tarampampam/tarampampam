@@ -22,11 +22,11 @@
 
 
 - [tarampampam/video-dl-bot](https://github.com/tarampampam/video-dl-bot) - 🤖 A Telegram bot for downloading videos from various platforms directly within Telegram (1 week ago)
+- [gacts/gitleaks](https://github.com/gacts/gitleaks) - 🚀 GitHub action for running gitleaks/gitleaks (no license key is required) (1 week ago)
 - [gacts/add-to-release-notes](https://github.com/gacts/add-to-release-notes) - 🚀 This action allows you to add content to GitHub release notes programmatically (1 week ago)
-- [gacts/install-dnscontrol](https://github.com/gacts/install-dnscontrol) - 🚀 Installs DNSControl into your actions workflow (1 week ago)
 - [gacts/directory-listing](https://github.com/gacts/directory-listing) - 🚀 GitHub Action to generate `index.html` files for directory listings (1 week ago)
 - [iddqd-uk/apps](https://github.com/iddqd-uk/apps) - 💻 Charts &amp; configuration of the cluster (1 week ago)
-- [gacts/gitleaks](https://github.com/gacts/gitleaks) - 🚀 GitHub action for running gitleaks/gitleaks (no license key is required) (1 week ago)
+- [gacts/install-dnscontrol](https://github.com/gacts/install-dnscontrol) - 🚀 Installs DNSControl into your actions workflow (1 week ago)
 
 #### 🌱 My latest projects
 
@@ -38,7 +38,7 @@
 #### 🚀 Latest releases I've contributed to
 
 
-- [tarampampam/3proxy-docker](https://github.com/tarampampam/3proxy-docker) ([v2.9.0](https://github.com/tarampampam/3proxy-docker/releases/tag/v2.9.0), 3 days ago) - 🥷 Powerful and lightweight proxy server (3proxy) in a minimal docker image
+- [tarampampam/3proxy-docker](https://github.com/tarampampam/3proxy-docker) ([v2.9.0](https://github.com/tarampampam/3proxy-docker/releases/tag/v2.9.0), 4 days ago) - 🥷 Powerful and lightweight proxy server (3proxy) in a minimal docker image
 - [gacts/directory-listing](https://github.com/gacts/directory-listing) ([v1.1.0](https://github.com/gacts/directory-listing/releases/tag/v1.1.0), 1 week ago) - 🚀 GitHub Action to generate `index.html` files for directory listings
 - [gacts/add-to-release-notes](https://github.com/gacts/add-to-release-notes) ([v1.1.0](https://github.com/gacts/add-to-release-notes/releases/tag/v1.1.0), 1 week ago) - 🚀 This action allows you to add content to GitHub release notes programmatically
 - [gacts/gitleaks](https://github.com/gacts/gitleaks) ([v1.5.0](https://github.com/gacts/gitleaks/releases/tag/v1.5.0), 1 week ago) - 🚀 GitHub action for running gitleaks/gitleaks (no license key is required)
