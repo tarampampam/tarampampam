@@ -1,7 +1,9 @@
 #!/usr/bin/make
 
 HUGO_VERSION := 0.173.1
+WEASYPRINT_VERSION := 70.0
 CURRENT_ARCH := $(shell dpkg --print-architecture)
+RELATIVEURLS := true
 
 bin/hugo: ## Download hugo binary
 	mkdir -pv ./bin
@@ -10,43 +12,24 @@ bin/hugo: ## Download hugo binary
 		arm64) HUGO_FILE_NAME="hugo_$(HUGO_VERSION)_linux-arm64.tar.gz" ;; \
 		*) echo "Unsupported architecture: $(CURRENT_ARCH)" >&2 && exit 1 ;; \
 	esac; \
-	curl -fsSL "https://github.com/gohugoio/hugo/releases/download/v$(HUGO_VERSION)/$${HUGO_FILE_NAME}" | tar -xz -C ./bin hugo
+	curl -fsSL "https://github.com/gohugoio/hugo/releases/download/v$(HUGO_VERSION)/$${HUGO_FILE_NAME}" \
+		| tar -xz -C ./bin hugo
+	./bin/hugo version
+
+bin/weasyprint: ## Set up isolated WeasyPrint
+	python3 -m venv --without-pip ./bin/weasyprint
+	python3 -m pip --python ./bin/weasyprint/bin/python install --no-cache-dir --disable-pip-version-check \
+		weasyprint==$(WEASYPRINT_VERSION)
+	./bin/weasyprint/bin/weasyprint --info
 
 start: bin/hugo ## Start local hugo live server
 	./bin/hugo server --watch --baseURL 'http://127.0.0.1:1313/' --port 1313
 
-build: bin/hugo ## Build static site
-	HUGO_RELATIVEURLS=true ./bin/hugo --minify -d ./dist
+build: bin/hugo bin/weasyprint ## Build static site
+	HUGO_RELATIVEURLS=$(RELATIVEURLS) ./bin/hugo --minify -d ./dist
+	./bin/weasyprint/bin/weasyprint --quiet ./dist/index.html ./static/cv.pdf
+	mkdir -p ./static/ru
+	./bin/weasyprint/bin/weasyprint --quiet ./dist/ru/index.html ./static/ru/cv.pdf
 
-#SHELL = /bin/bash
-#
-## Image page: <https://hub.docker.com/r/klakegg/hugo>
-#HUGO_IMAGE := klakegg/hugo:0.101.0-ext-alpine
-#RUN_ARGS = --rm -v "$(shell pwd):/src:rw" --user "$(shell id -u):$(shell id -g)"
-#
-#.PHONY : help shell start clean
-#.DEFAULT_GOAL : help
-#
-#help: ## Show this help
-#	@printf "\033[33m%s:\033[0m\n" 'Available commands'
-#	@awk 'BEGIN {FS = ":.*?## "} /^[a-zA-Z_-]+:.*?## / {printf "  \033[32m%-18s\033[0m %s\n", $$1, $$2}' $(MAKEFILE_LIST)
-#
-#shell: ## Open shell into container with hugo
-#	docker run $(RUN_ARGS) -ti --entrypoint /bin/sh $(HUGO_IMAGE)
-#
-#start: ## Start local hugo live server
-#	docker run $(RUN_ARGS) -p 1313:1313 -ti $(HUGO_IMAGE) server \
-#		--watch \
-#		--logFile /dev/stdout \
-#		--baseURL 'http://127.0.0.1:1313/' \
-#		--port 1313 \
-#		--bind 0.0.0.0
-#
-#build: ## Build static site
-#	docker run $(RUN_ARGS) -e "HUGO_RELATIVEURLS=true" -e "HUGO_GOOGLEANALYTICS=" $(HUGO_IMAGE) --minify -d ./dist
-#
-#pdf: build ## Generate PDF files
-#	wkhtmltopdf --lowquality ./dist/ru/index.html ./cv.pdf
-#
-#clean: ## Make some clean
-#	-rm -R ./dist ./public ./resources ./.hugo_build.lock
+clean: ## Make some clean
+	-rm -r ./bin ./dist ./tmp ./static/cv.pdf ./static/ru/cv.pdf ./.hugo_build.lock
