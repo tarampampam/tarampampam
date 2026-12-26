@@ -1,17 +1,18 @@
+# yaml-language-server: $schema=https://www.schemastore.org/hugo.json
+
 enableEmoji: true
 noChmod: true # Don’t sync permission mode of files
 noTimes: true # Don’t sync modification time of files
 disableHugoGeneratorInject: true
 
 caches:
-  getJson: {dir: ':resourceDir/_cache', maxAge: 6h}
-  getResource: {dir: ':resourceDir/_cache', maxAge: 6h}
+  getresource: {dir: ':resourceDir/_cache', maxAge: 6h}
 
 security:
   funcs: {getenv: ['^HUGO_', '^GITHUB_']}
 
 enableRobotsTXT: true
-disableKinds: [RSS, taxonomy, section, term] # page, home, sitemap, robotsTXT, 404
+disableKinds: [rss, taxonomy, section, term] # page, home, sitemap, robotsTXT, 404
 
 params:
   noindex: true
@@ -23,11 +24,11 @@ params:
   formSpree:
     url: https://formspree.io/f/mqkjavza
 
-languageCode: en-us
+locale: en-us
 defaultContentLanguage: en
 languages:
   en:
-    languageName: English
+    label: English
     title: Tarampampam's CV
     weight: 10
     params:
@@ -35,7 +36,7 @@ languages:
       openGraphImageName: opengraph-en.png
 
   ru:
-    languageName: Русский
+    label: Русский
     title: Резюме
     weight: 5
     params:

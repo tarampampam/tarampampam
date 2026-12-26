@@ -1,3 +1,10 @@
+## Binaries
+/bin
+
+## Temp dirs & trash
+/temp
+/tmp
+
 /resources
 /public
 /dist

@@ -47,11 +47,11 @@
 
 <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}</title>
 
-<style>{{ ((resources.Get "styles/minimal.scss") | resources.ToCSS | minify).Content | safeCSS }}</style>
+<style>{{ ((resources.Get "styles/minimal.scss") | css.Sass | minify).Content | safeCSS }}</style>
 
 {{ $css := slice
   (resources.GetRemote "https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css")
-  ((resources.Get "styles/main.scss") | resources.ToCSS) -}}
+  ((resources.Get "styles/main.scss") | css.Sass) -}}
 
 {{- $bundleCSS := $css | resources.Concat "styles.css" | resources.Minify -}}
 
@@ -72,7 +72,7 @@
 
 {{ if .IsTranslated }}
   {{ range .Translations }}
-  <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}" title="{{ .Language.LanguageName }}">
+  <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}" title="{{ .Language.Label }}">
   <link rel="prerender" href="{{ .Permalink }}" />
   {{ end }}
 {{ end }}

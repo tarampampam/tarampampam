@@ -5,9 +5,9 @@
         <h3 class="pb-5 text-uppercase">{{ i18n "experience.experience" }}</h3>
         <ul class="list list-unstyled ps-1">
           {{ range sort (where .Site.Pages "Section" "experience") "Weight" "desc" }}
-          {{- if .Params.title }}
+          {{- if .Title }}
           <li>
-            <h4 class="my-0">{{ .Params.title }}</h4>
+            <h4 class="my-0">{{ .Title }}</h4>
             {{- if .Params.project -}}<span>{{- if .Params.link -}}
             <a href="{{ .Params.link }}" rel="nofollow">{{ .Params.project }}</a> &bull;
             {{- else -}}
@@ -33,10 +33,10 @@
         </ul>
       </div>
       <div class="col-12 col-lg-4">
-        {{ if .Site.Data.skills.items }}
+        {{ if hugo.Data.skills.items }}
         <div class="skill">
           <h3 class="text-uppercase pb-5 text-lg-end">{{ i18n "skills.skills" }}</h3>
-          {{ range .Site.Data.skills.items }}
+          {{ range hugo.Data.skills.items }}
           <div class="pb-4">
             <div class="d-flex">
               {{ $progress := .progress | default 0 -}}
@@ -84,10 +84,10 @@
           {{- end }}
         </div>
         {{- end }}
-        {{ if .Site.Data.projects.items }}
+        {{ if hugo.Data.projects.items }}
         <div class="projects">
           <h3 class="pb-5 text-uppercase text-lg-end">{{ i18n "projects.my-projects" }}</h3>
-          {{ range .Site.Data.projects.items }}
+          {{ range hugo.Data.projects.items }}
           <div class="project text-lg-end">
             <h5 class="mb-2">
               <a href="{{ .link }}" target="_blank">{{ .title | markdownify }}</a>
@@ -98,14 +98,18 @@
               {{- end -}}
 
               {{- if .gitHubRepo }}
-              {{- with getJSON (printf "https://api.github.com/repos/%s" .gitHubRepo) (dict "Authorization" $githubAuth) -}}
-              {{ with .Err }}
-              {{ warnf "%s" . }}
-              {{- else -}}
-              <span class="stargazers">
-                <span class="icon">{{ (resources.Get "icons/star.svg").Content | safeHTML }}</span> {{ .stargazers_count }}
-              </span>
-              {{- end -}}
+              {{- $url := printf "https://api.github.com/repos/%s" .gitHubRepo -}}
+              {{- $opts := dict -}}
+              {{- if $githubAuth -}}{{- $opts = dict "headers" (dict "Authorization" $githubAuth) -}}{{- end -}}
+              {{- with try (resources.GetRemote $url $opts) -}}
+                {{- with .Err -}}
+                {{ warnf "%s" . }}
+                {{- else with .Value -}}
+                {{- $data := . | transform.Unmarshal -}}
+                <span class="stargazers">
+                  <span class="icon">{{ (resources.Get "icons/star.svg").Content | safeHTML }}</span> {{ $data.stargazers_count }}
+                </span>
+                {{- end -}}
               {{- end -}}
               {{- end }}
             </h5>

@@ -1,11 +1,14 @@
-name: update-cv
+# yaml-language-server: $schema=https://www.schemastore.org/github-workflow.json
+# docs: https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions
+
+name: 📝 Update CV
 
 on:
   workflow_dispatch: {}
-  schedule: [cron: '0 0 */1 * *']
   push:
     branches: [master, main]
     paths: [cv/**, .github/workflows/update-cv.yml]
+  schedule: [{cron: '0 0 */1 * *', timezone: 'Etc/UTC'}]
 
 concurrency:
   group: ${{ github.ref }}-cv
@@ -18,7 +21,7 @@ jobs:
       - uses: actions/checkout@v7
 
       - uses: peaceiris/actions-hugo@v3
-        with: {hugo-version: 0.101.0, extended: true}
+        with: {hugo-version: 0.173.1, extended: true, dart-sass-version: 2.3.0}
 
       # wkhtmltopdf is no longer in the Ubuntu repos, so install the upstream build (https://wkhtmltopdf.org/)
       - run: |
@@ -57,7 +60,7 @@ jobs:
       - uses: actions/checkout@v7
 
       - uses: peaceiris/actions-hugo@v3
-        with: {hugo-version: 0.101.0, extended: true}
+        with: {hugo-version: 0.173.1, extended: true, dart-sass-version: 2.3.0}
 
       - run: hugo --minify --baseURL "https://cv.tarampamp.am/" -d ./dist
         env: {GITHUB_TOKEN: '${{ secrets.GITHUB_TOKEN }}'}
