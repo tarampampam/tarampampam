@@ -3,6 +3,7 @@
 
 ## Built site
 /dist
+/public
 
 ## All generated PDF files
 *.pdf

@@ -3,6 +3,10 @@
   --block-top-offset: 35pt;
 }
 
+@page {
+  size: A4;
+}
+
 html, body {
   font-family: 'Raleway', sans-serif;
   font-weight: 500;
