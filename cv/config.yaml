@@ -5,6 +5,8 @@ noChmod: true # Don’t sync permission mode of files
 noTimes: true # Don’t sync modification time of files
 disableHugoGeneratorInject: true
 
+resourceDir: tmp/resources # keep Hugo's _gen/_cache out of the repo root
+
 caches:
   getresource: {dir: ':resourceDir/_cache', maxAge: 6h}
 
