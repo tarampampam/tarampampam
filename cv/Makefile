@@ -1,29 +1,19 @@
 #!/usr/bin/make
 
 HUGO_VERSION := 0.173.1
-DART_SASS_VERSION := 2.3.0
 CURRENT_ARCH := $(shell dpkg --print-architecture)
 
-bin/dart-sass/sass: ## Download dart-sass binary (hugo needs it to transpile scss)
+bin/hugo: ## Download hugo binary
 	mkdir -pv ./bin
 	case "$(CURRENT_ARCH)" in \
-		amd64) SASS_ARCH="x64" ;; \
-		arm64) SASS_ARCH="arm64" ;; \
-		*) echo "Unsupported architecture: $(CURRENT_ARCH)" >&2 && exit 1 ;; \
-	esac; \
-	curl -fsSL "https://github.com/sass/dart-sass/releases/download/$(DART_SASS_VERSION)/dart-sass-$(DART_SASS_VERSION)-linux-$${SASS_ARCH}.tar.gz" | tar -xz -C ./bin
-
-bin/hugo: bin/dart-sass/sass ## Download hugo binary
-	mkdir -pv ./bin
-	case "$(CURRENT_ARCH)" in \
-		amd64) HUGO_FILE_NAME="hugo_extended_$(HUGO_VERSION)_linux-amd64.tar.gz" ;; \
-		arm64) HUGO_FILE_NAME="hugo_extended_$(HUGO_VERSION)_linux-arm64.tar.gz" ;; \
+		amd64) HUGO_FILE_NAME="hugo_$(HUGO_VERSION)_linux-amd64.tar.gz" ;; \
+		arm64) HUGO_FILE_NAME="hugo_$(HUGO_VERSION)_linux-arm64.tar.gz" ;; \
 		*) echo "Unsupported architecture: $(CURRENT_ARCH)" >&2 && exit 1 ;; \
 	esac; \
 	curl -fsSL "https://github.com/gohugoio/hugo/releases/download/v$(HUGO_VERSION)/$${HUGO_FILE_NAME}" | tar -xz -C ./bin hugo
 
 start: bin/hugo ## Start local hugo live server
-	PATH="$(CURDIR)/bin/dart-sass:$$PATH" ./bin/hugo server --watch --baseURL 'http://127.0.0.1:1313/' --port 1313
+	./bin/hugo server --watch --baseURL 'http://127.0.0.1:1313/' --port 1313
 
 #SHELL = /bin/bash
 #

@@ -47,11 +47,16 @@
 
 <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}</title>
 
-<style>{{ ((resources.Get "styles/minimal.scss") | css.Sass | minify).Content | safeCSS }}</style>
+<style>{{ (resources.Get "styles/minimal.css" | minify).Content | safeCSS }}</style>
 
 {{ $css := slice
-  (resources.GetRemote "https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css")
-  ((resources.Get "styles/main.scss") | css.Sass) -}}
+  (resources.Get "styles/vendor/bootstrap.min.css")
+  (resources.Get "styles/main.css")
+  (resources.Get "styles/sections/about.css")
+  (resources.Get "styles/sections/experience.css")
+  (resources.Get "styles/sections/skills.css")
+  (resources.Get "styles/sections/project.css")
+  (resources.Get "styles/sections/contact.css") -}}
 
 {{- $bundleCSS := $css | resources.Concat "styles.css" | resources.Minify -}}
 

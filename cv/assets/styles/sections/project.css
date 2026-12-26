@@ -1,0 +1,25 @@
+.projects {
+  padding-top: var(--block-top-offset);
+}
+
+.projects .project {
+  margin-bottom: 1.5rem;
+}
+
+.projects .project .stargazers {
+  font-size: .7em;
+  font-weight: 600;
+  padding-left: .5em;
+}
+
+.projects .project .stargazers .icon svg {
+  height: 1.1em;
+  margin-bottom: .15em;
+  padding-right: .15em;
+}
+
+@media print {
+  .projects {
+    display: none;
+  }
+}

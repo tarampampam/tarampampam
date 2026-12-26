@@ -1,0 +1,84 @@
+.experience .working-experience {
+  padding-top: var(--block-top-offset);
+}
+
+.experience .working-experience .list > li {
+  position: relative;
+  border-left: 2px solid var(--color-border-primary);
+  padding-left: 30px;
+  padding-bottom: 2.3rem;
+}
+
+.experience .working-experience .list > li:last-child {
+  padding-bottom: 0;
+}
+
+.experience .working-experience .list > li:after {
+  position: absolute;
+  top: 0;
+  left: -.69em;
+  width: 1.2em;
+  height: 1.2em;
+  border-radius: 50%;
+  border: 2px solid;
+  background: var(--color-border-inverted);
+  content: "";
+  transition: background-color 300ms;
+}
+
+.experience .working-experience .list > li:hover:after {
+  background: var(--color-border-primary);
+}
+
+.experience .working-experience .list > li h4 {
+  position: relative;
+  top: -.15em;
+  font-weight: 600;
+}
+
+.experience .working-experience .list > li span,
+.experience .working-experience .list > li .data {
+  font-weight: 600;
+}
+
+.experience .working-experience .list > li .content {
+  padding-top: .7em;
+  padding-bottom: .7em;
+}
+
+.experience .working-experience .list > li .content p,
+.experience .working-experience .list > li .content ul {
+  padding-bottom: .7em;
+}
+
+.experience .working-experience .list > li .content p:last-child,
+.experience .working-experience .list > li .content ul:last-child {
+  padding-bottom: 0;
+}
+
+.experience .working-experience .list > li .content p {
+  margin-bottom: 0;
+}
+
+.experience .working-experience .list > li .content ul {
+  padding-left: 1em;
+}
+
+.experience .working-experience .list > li .content ul li {
+  list-style-type: square;
+}
+
+.experience .working-experience .list .badge {
+  font-size: .85em;
+  background-color: var(--color-bg-light);
+  color: var(--color-text-primary);
+}
+
+@media print {
+  .experience > .container {
+    margin-left: 10%;
+    margin-right: 5%;
+    width: 85%;
+    max-width: 85%;
+  }
+}
