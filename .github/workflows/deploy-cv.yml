@@ -6,7 +6,7 @@ name: 📝 Update CV
 on:
   workflow_dispatch: {}
   push:
-    branches: [master, main]
+    #branches: [master, main] # TODO: uncomment this when the workflow is ready for production
     paths: [cv/**, .github/workflows/deploy-cv.yml]
   schedule: [{cron: '0 0 */1 * *', timezone: 'Etc/UTC'}]
 
