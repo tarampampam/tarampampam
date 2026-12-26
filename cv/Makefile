@@ -4,13 +4,8 @@ HUGO_VERSION := 0.173.1
 CHROME_VERSION := 159.0.8154.112
 CURRENT_ARCH := $(shell dpkg --print-architecture)
 RELATIVEURLS := true
-CHROME_FLAGS := --headless \
-	--no-sandbox \
-	--disable-gpu \
-	--disable-dev-shm-usage \
-	--hide-scrollbars \
-	--no-pdf-header-footer \
-	--run-all-compositor-stages-before-draw
+CHROME_FLAGS := --headless --no-sandbox --disable-gpu --disable-dev-shm-usage \
+	--hide-scrollbars --no-pdf-header-footer --run-all-compositor-stages-before-draw
 
 bin/hugo: ## Download hugo binary (https://github.com/gohugoio/hugo)
 	mkdir -pv ./bin

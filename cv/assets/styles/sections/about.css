@@ -46,10 +46,10 @@
 
 @media print {
   .about-me > .container {
-    margin-left: 10%;
-    margin-right: 5%;
-    width: 85%;
-    max-width: 85%;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
   }
 
   .about-me .download-cv {
@@ -63,5 +63,15 @@
   .about-me .extra .row > * { /* copy-paste bootstrap `row-cols-sm-2` rule */
     flex: 0 0 auto;
     width: 50%;
+  }
+
+  .about-me .content {
+    margin-bottom: 0 !important;
+  }
+
+  .about-me .extra {
+    margin-top: 0 !important;
+    padding-top: 2rem !important;
+    padding-bottom: 0 !important;
   }
 }

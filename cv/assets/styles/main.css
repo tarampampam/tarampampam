@@ -5,6 +5,17 @@
 
 @page {
   size: A4;
+  margin: 15mm 13mm 15mm 22mm;
+}
+
+@media print {
+  html {
+    font-size: 10.5pt;
+  }
+
+  body {
+    padding: 0;
+  }
 }
 
 html, body {

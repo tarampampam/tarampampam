@@ -76,9 +76,33 @@
 
 @media print {
   .experience > .container {
-    margin-left: 10%;
-    margin-right: 5%;
-    width: 85%;
-    max-width: 85%;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  .experience .working-experience {
+    padding-top: 2rem;
+  }
+
+  .experience h3 {
+    padding-bottom: 1.2rem !important;
+  }
+
+  .experience h4 {
+    break-after: avoid;
+  }
+
+  .experience .working-experience .list > li .content {
+    break-before: avoid;
+  }
+
+  .experience .working-experience .list {
+    padding-left: 1em !important;
+  }
+
+  .experience .working-experience .list > li {
+    padding-bottom: 1.5rem;
   }
 }
