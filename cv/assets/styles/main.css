@@ -47,9 +47,3 @@ h1:before {
   height: .15em;
   background: var(--color-text-primary);
 }
-
-@media print {
-  body {
-    padding-top: var(--block-top-offset);
-  }
-}

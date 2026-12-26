@@ -15,6 +15,9 @@ bin/hugo: ## Download hugo binary
 start: bin/hugo ## Start local hugo live server
 	./bin/hugo server --watch --baseURL 'http://127.0.0.1:1313/' --port 1313
 
+build: bin/hugo ## Build static site
+	HUGO_RELATIVEURLS=true ./bin/hugo --minify -d ./dist
+
 #SHELL = /bin/bash
 #
 ## Image page: <https://hub.docker.com/r/klakegg/hugo>

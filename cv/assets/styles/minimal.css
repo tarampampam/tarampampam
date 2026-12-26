@@ -33,7 +33,7 @@
 }
 
 body {
-  margin: 10%;
+  padding: 70pt 0;
   background-color: var(--color-bg-primary);
   color: var(--color-text-primary);
 }

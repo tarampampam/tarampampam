@@ -1,7 +1,3 @@
-.about-me > .container {
-  padding-top: 70pt;
-}
-
 .about-me .content h1,
 .about-me .content h2,
 .about-me .content h3,
@@ -54,7 +50,6 @@
     margin-right: 5%;
     width: 85%;
     max-width: 85%;
-    padding-top: 30pt; /* for pdf */
   }
 
   .about-me .download-cv {

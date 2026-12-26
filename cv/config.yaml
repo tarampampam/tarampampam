@@ -21,8 +21,6 @@ params:
     downloadFileName: resume_nick_software_engineer_solution_architect
   keywords: [tarampampam, cv]
   description: Tarampampam's CV
-  formSpree:
-    url: https://formspree.io/f/mqkjavza
 
 locale: en-us
 defaultContentLanguage: en

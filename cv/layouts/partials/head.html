@@ -55,12 +55,11 @@
   (resources.Get "styles/sections/about.css")
   (resources.Get "styles/sections/experience.css")
   (resources.Get "styles/sections/skills.css")
-  (resources.Get "styles/sections/project.css")
-  (resources.Get "styles/sections/contact.css") -}}
+  (resources.Get "styles/sections/project.css") -}}
 
 {{- $bundleCSS := $css | resources.Concat "styles.css" | resources.Minify -}}
 
-<link rel="stylesheet" href="{{ $bundleCSS.Permalink }}?v={{ md5 ($bundleCSS.Content) }}">
+<link rel="stylesheet" href="{{ $bundleCSS.RelPermalink }}?v={{ md5 ($bundleCSS.Content) }}">
 
 {{ $deferredCSS := slice
   "https://fonts.bunny.net/css2?family=Raleway:wght@400;500;600;700&display=swap" }}

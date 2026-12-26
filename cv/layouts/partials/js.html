@@ -14,6 +14,6 @@
 
 {{- with $scripts | resources.Concat "combined-scripts.js" | resources.Minify }}
   {{- if gt (len .Content ) 16 -}}
-  <script defer src="{{ .Permalink }}?v={{ md5 (.Content) }}"></script>
+  <script defer src="{{ .RelPermalink }}?v={{ md5 (.Content) }}"></script>
   {{- end -}}
 {{- end }}
