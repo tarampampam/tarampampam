@@ -39,12 +39,11 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: {name: dist, path: ./cv/public}
-      - run: ls -la && ls -la ./public
-#      - uses: cloudflare/wrangler-action@v4
-#        with:
-#          apiToken: ${{ secrets.CLOUDFLARE_PAGES_DEPLOY_TOKEN }}
-#          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-#          gitHubToken: ${{ secrets.GITHUB_TOKEN }}
-#          # docs: https://developers.cloudflare.com/workers/wrangler/commands/pages/#pages-deploy
-#          command: pages deploy ./cv/public --project-name=cv-tarampamp-am --branch=main
-#        env: {WRANGLER_SEND_METRICS: false}
+      - uses: cloudflare/wrangler-action@v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_PAGES_DEPLOY_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          gitHubToken: ${{ secrets.GITHUB_TOKEN }}
+          # docs: https://developers.cloudflare.com/workers/wrangler/commands/pages/#pages-deploy
+          command: pages deploy ./cv/public --project-name=cv-tarampamp-am --branch=main
+        env: {WRANGLER_SEND_METRICS: false}
