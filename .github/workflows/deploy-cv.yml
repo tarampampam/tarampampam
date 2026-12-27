@@ -27,7 +27,7 @@ jobs:
       - uses: actions/cache@v6
         with: {path: ./cv/bin, key: "${{ runner.os }}-${{ runner.arch }}-makefile-${{ hashFiles('./cv/Makefile') }}"}
       - run: make build RELATIVEURLS=false
-        env: {GITHUB_TOKEN: '${{ secrets.GITHUB_TOKEN }}'}
+        env: {GITHUB_TOKEN: '${{ secrets.GITHUB_TOKEN }}', HUGO_BASEURL: 'https://cv.tarampamp.am/'}
       - uses: actions/upload-artifact@v7
         with: {name: dist, path: ./cv/public, retention-days: 1}
 
