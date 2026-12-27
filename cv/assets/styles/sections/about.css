@@ -1,0 +1,77 @@
+.about-me .content h1,
+.about-me .content h2,
+.about-me .content h3,
+.about-me .content h4,
+.about-me .content h5,
+.about-me .content h6 {
+  padding-bottom: .4em;
+}
+
+.about-me .content p {
+  margin-top: 0;
+  margin-bottom: 1em;
+}
+
+.about-me .download-cv {
+  color: var(--color-text-primary);
+  border-color: var(--color-border-primary);
+}
+
+.about-me .download-cv .icon svg {
+  height: 1.5em;
+  padding-bottom: .3em;
+}
+
+.about-me .alt-languages .icon svg {
+  height: 1.3em;
+}
+
+.about-me .extra h1:before,
+.about-me .extra h2:before {
+  display: none;
+}
+
+.about-me .extra a {
+  font-weight: 600;
+}
+
+.about-me .extra .text-box .icon svg {
+  height: 1.1em;
+  padding-bottom: .15em;
+}
+
+.about-me .extra .icon-box .icon svg {
+  height: 2em;
+}
+
+@media print {
+  .about-me > .container {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  .about-me .download-cv {
+    display: none;
+  }
+
+  .about-me .alt-languages {
+    display: none;
+  }
+
+  .about-me .extra .row > * { /* copy-paste bootstrap `row-cols-sm-2` rule */
+    flex: 0 0 auto;
+    width: 50%;
+  }
+
+  .about-me .content {
+    margin-bottom: 0 !important;
+  }
+
+  .about-me .extra {
+    margin-top: 0 !important;
+    padding-top: 2rem !important;
+    padding-bottom: 0 !important;
+  }
+}

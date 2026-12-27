@@ -1,33 +1,56 @@
 #!/usr/bin/make
-SHELL = /bin/bash
 
-# Image page: <https://hub.docker.com/r/klakegg/hugo>
-HUGO_IMAGE := klakegg/hugo:0.101.0-ext-alpine
-RUN_ARGS = --rm -v "$(shell pwd):/src:rw" --user "$(shell id -u):$(shell id -g)"
+HUGO_VERSION := 0.173.1
+CHROME_VERSION := 159.0.8154.112
+CURRENT_ARCH := $(shell dpkg --print-architecture)
+RELATIVEURLS := true
+CHROME_FLAGS := --headless --no-sandbox --disable-gpu --disable-dev-shm-usage \
+	--hide-scrollbars --no-pdf-header-footer --run-all-compositor-stages-before-draw \
+	--no-first-run --disable-features=MediaRouter,DialMediaRouteProvider
 
-.PHONY : help shell start clean
-.DEFAULT_GOAL : help
+bin/hugo: ## Download hugo binary (https://github.com/gohugoio/hugo)
+	mkdir -pv ./bin
+	case "$(CURRENT_ARCH)" in \
+		amd64) HUGO_FILE_NAME="hugo_$(HUGO_VERSION)_linux-amd64.tar.gz" ;; \
+		arm64) HUGO_FILE_NAME="hugo_$(HUGO_VERSION)_linux-arm64.tar.gz" ;; \
+		*) echo "Unsupported architecture: $(CURRENT_ARCH)" >&2 && exit 1 ;; \
+	esac; \
+	curl -fsSL "https://github.com/gohugoio/hugo/releases/download/v$(HUGO_VERSION)/$${HUGO_FILE_NAME}" \
+		| tar -xz -C ./bin hugo
+	./bin/hugo version
 
-help: ## Show this help
-	@printf "\033[33m%s:\033[0m\n" 'Available commands'
-	@awk 'BEGIN {FS = ":.*?## "} /^[a-zA-Z_-]+:.*?## / {printf "  \033[32m%-18s\033[0m %s\n", $$1, $$2}' $(MAKEFILE_LIST)
+bin/chrome/chrome-headless-shell: ## Download headless Chrome
+	mkdir -pv ./bin ./tmp
+	case "$(CURRENT_ARCH)" in \
+		amd64) CHROME_FILE_URL="linux64/chrome-headless-shell-linux64.zip" ;; \
+		arm64) CHROME_FILE_URL="linux-arm64/chrome-headless-shell-linux-arm64.zip" ;; \
+		*) echo "Unsupported architecture: $(CURRENT_ARCH)" >&2 && exit 1 ;; \
+	esac; \
+	curl -fsSL "https://storage.googleapis.com/chrome-for-testing-public/$(CHROME_VERSION)/$${CHROME_FILE_URL}" \
+		-o ./tmp/chrome-headless.zip
+	unzip -q -o ./tmp/chrome-headless.zip -d ./tmp
+	mv ./tmp/chrome-headless-* ./bin/chrome
+	rm -f ./tmp/chrome-headless.zip
+	./bin/chrome/chrome-headless-shell --version
 
-shell: ## Open shell into container with hugo
-	docker run $(RUN_ARGS) -ti --entrypoint /bin/sh $(HUGO_IMAGE)
+.PHONY: tmp/for-pdf
+tmp/for-pdf: bin/hugo ## Build temporary HTML files (for PDF generation)
+	HUGO_RELATIVEURLS=true ./bin/hugo --minify -d ./tmp/for-pdf
 
-start: ## Start local hugo live server
-	docker run $(RUN_ARGS) -p 1313:1313 -ti $(HUGO_IMAGE) server \
-		--watch \
-		--logFile /dev/stdout \
-		--baseURL 'http://127.0.0.1:1313/' \
-		--port 1313 \
-		--bind 0.0.0.0
+static/cv.pdf: tmp/for-pdf bin/chrome/chrome-headless-shell ## Generate PDF (EN version)
+	./bin/chrome/chrome-headless-shell $(CHROME_FLAGS) --print-to-pdf=./static/cv.pdf \
+		"file://$(CURDIR)/tmp/for-pdf/index.html"
 
-build: ## Build static site
-	docker run $(RUN_ARGS) -e "HUGO_RELATIVEURLS=true" -e "HUGO_GOOGLEANALYTICS=" $(HUGO_IMAGE) --minify -d ./dist
+static/ru/cv.pdf: tmp/for-pdf bin/chrome/chrome-headless-shell ## Generate PDF (RU version)
+	mkdir -pv ./static/ru
+	./bin/chrome/chrome-headless-shell $(CHROME_FLAGS) --print-to-pdf=./static/ru/cv.pdf \
+		"file://$(CURDIR)/tmp/for-pdf/ru/index.html"
 
-pdf: build ## Generate PDF files
-	wkhtmltopdf --lowquality ./dist/ru/index.html ./cv.pdf
+start: bin/hugo static/cv.pdf static/ru/cv.pdf ## Start local hugo live server
+	./bin/hugo server --watch --baseURL 'http://127.0.0.1:1313/' --port 1313
 
-clean: ## Make some clean
-	-rm -R ./dist ./public ./resources ./.hugo_build.lock
+build: bin/hugo static/cv.pdf static/ru/cv.pdf ## Build the site (for production use `make build RELATIVEURLS=false`)
+	HUGO_RELATIVEURLS=$(RELATIVEURLS) ./bin/hugo --minify
+
+clean: ## Clean up all the stuff
+	-rm -r ./bin ./public ./tmp ./static/cv.pdf ./static/ru/cv.pdf ./.hugo_build.lock

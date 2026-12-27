@@ -1,0 +1,46 @@
+.skill {
+  padding-top: var(--block-top-offset);
+}
+
+.skill span {
+  font-weight: 600;
+}
+
+.skill .icon svg {
+  height: 1.3em;
+}
+
+.skill .percent:after {
+  content: "%";
+  font-size: .8em;
+}
+
+.skill .bar {
+  border: 2px solid var(--color-border-primary);
+  min-height: 1.3em;
+  display: flex;
+}
+
+@keyframes animateBar {
+  0% { transform: scaleX(0); opacity: 0; }
+  100% { transform: scaleX(1); opacity: 1; }
+}
+
+.skill .bar > div {
+  box-sizing: border-box;
+  height: .7em;
+  max-width: 100%;
+  margin: 4px;
+  background-color: var(--color-border-primary);
+  -webkit-print-color-adjust: exact;
+  animation-name: animateBar;
+  animation-iteration-count: 1;
+  animation-timing-function: ease-in;
+  animation-duration: 150ms;
+}
+
+@media print {
+  .skill {
+    display: none;
+  }
+}

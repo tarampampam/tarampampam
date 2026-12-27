@@ -31,3 +31,18 @@
     --color-link-underline: #006da9;
   }
 }
+
+body {
+  padding: 70pt 0;
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+}
+
+body a,
+body a:hover {
+  color: var(--color-text-primary);
+}
+
+.icon svg {
+  height: 1em;
+}

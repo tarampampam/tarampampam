@@ -12,7 +12,7 @@
           <div class="align-self-center">
             {{ if .Site.Params.cvDownload.showButton -}}
             <a class="btn fw-bold text-nowrap px-4 download-cv me-lg-3 mb-3 mb-lg-0 no-underline"
-               href="{{ printf "%s/%s" (strings.TrimRight "/" .Site.BaseURL) (strings.TrimLeft "/" .Site.Params.cvLink) | safeURL }}"
+               href="{{ .Site.Params.cvLink | relURL }}"
                {{- if .Site.Params.cvDownload.downloadFileName }}
                  download="{{ .Site.Params.cvDownload.downloadFileName | urlize }}"
                {{- end -}}>
@@ -28,7 +28,7 @@
               {{ i18n "translations.also-available-in" }}
               {{- range $i, $e := .Translations -}}
                 {{- $langName := i18n (printf "translations.%s" $e.Lang) -}}
-                {{ if $i }}, {{ end }} <a href="{{ .Permalink }}">{{ if $langName }}{{ $langName }}{{ else }}{{ $e.Lang }}{{ end }}</a>
+                {{ if $i }}, {{ end }} <a href="{{ .RelPermalink }}">{{ if $langName }}{{ $langName }}{{ else }}{{ $e.Lang }}{{ end }}</a>
               {{- end -}}.
             </div>
             {{ end }}
@@ -36,10 +36,10 @@
         </div>
       </div>
       <div class="extra col-lg-4 pt-4 mt-3 pt-lg-0 pm-lg-0 pb-1 text-lg-end">
-        {{ if .Site.Data.contacts.items }}
+        {{ if hugo.Data.contacts.items }}
         <h2 class="text-uppercase pb-3 mb-3 mb-lg-0">{{ i18n "about.contact" }}</h2>
           <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-1">
-            {{ range .Site.Data.contacts.items }}
+            {{ range hugo.Data.contacts.items }}
             <div class="d-flex flex-lg-row-reverse">
               {{ if .icon }}
               {{- $iconFile := resources.GetMatch (printf "icons/%s.svg" .icon) | resources.Minify -}}

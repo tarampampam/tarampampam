@@ -1,6 +1,15 @@
-/resources
+## Binaries
+/bin
+
+## Built site
 /public
-/dist
+
+## All generated PDF files
+*.pdf
+
+## Hugo-specific files
 /.hugo_build.lock
-/4pdf
-/*.pdf
+
+## Temp dirs & trash
+/temp
+/tmp
