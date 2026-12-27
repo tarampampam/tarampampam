@@ -2,6 +2,12 @@
 /.idea
 /.vscode
 
+## Say "hello" to wrangler
+/.wrangler
+/node_modules
+/package-lock.json
+/packahe.json
+
 ## AI shit
 /.copilot
 /.github/copilot*
