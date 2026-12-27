@@ -7,7 +7,7 @@ on:
   workflow_dispatch: {}
   push:
     branches: [master, main]
-    paths: [readme/README.md, .github/workflows/deploy-readme.yml]
+    paths: [readme/README.md, .github/workflows/update-readme.yml]
   schedule: [{cron: '0 0 */1 * *', timezone: 'Etc/UTC'}]
 
 concurrency:
@@ -15,7 +15,7 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  deploy:
+  update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -23,7 +23,6 @@ jobs:
         # noinspection UndefinedParamsPresent
         with: {args: '-write ./README.md ./readme/template.md'}
         env: {GITHUB_TOKEN: "${{ secrets.PAT_TOKEN }}"}
-
       - uses: stefanzweifel/git-auto-commit-action@v7
         with: {commit_message: 'docs(readme): Update generated repo README', branch: 'master'}
         env: {GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"}
